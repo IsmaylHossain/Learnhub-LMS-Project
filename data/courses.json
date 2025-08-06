@@ -1,0 +1,499 @@
+[
+    {
+        "id": 1,
+        "title": "Introduction to JavaScript",
+        "shortDescription": "Learn the fundamentals of JavaScript programming",
+        "description": "This course will teach you the core concepts of JavaScript, including variables, functions, objects, and more. You'll build several small projects to practice your skills and gain confidence in writing JavaScript code.",
+        "category": "programming",
+        "level": "beginner",
+        "instructor": "Sarah Johnson",
+        "duration": "6 weeks",
+        "price": 49.99,
+        "rating": 4.7,
+        "image": "https://campus.epam.com/static/news/255/self-study_03375353.png",
+        "learningPoints": [
+            "Understand JavaScript syntax and structure",
+            "Work with variables and data types",
+            "Create and use functions",
+            "Manipulate the DOM",
+            "Handle events",
+            "Write basic algorithms"
+        ],
+        "modules": [
+            {
+                "title": "Getting Started",
+                "lessons": [
+                    {
+                        "id": "1-1",
+                        "title": "What is JavaScript?",
+                        "link" : "https://www.youtube.com/watch?v=upDLs1sn7g4&pp=ygUSd2hhdCBpcyBqYXZhc2NyaXB0"
+                    },
+                    {
+                        "id": "1-2",
+                        "title": "Setting Up Your Environment",
+                        "link" : "https://www.youtube.com/watch?v=qq5O3f6gysY&pp=ygUiU2V0dGluZyBVcCBZb3VyIEVudmlyb25tZW50IGZvciBqcw%3D%3D"
+                    },
+                    {
+                        "id": "1-3",
+                        "title": "Your First JavaScript Program",
+                        "link" : "https://www.youtube.com/watch?v=W6NZfCO5SIk&pp=ygUVZmlyc3QgamF2YXNjcmlwdCBjb2Rl "
+                    }
+                ]
+            },
+            {
+                "title": "Core Concepts",
+                "lessons": [
+                    {
+                        "id": "1-4",
+                        "title": "Variables and Data Types",
+                        "link" : "https://www.youtube.com/watch?v=W6NZfCO5SIk&pp=ygUVZmlyc3QgamF2YXNjcmlwdCBjb2Rl "
+                    },
+                    {
+                        "id": "1-5",
+                        "title": "Operators and Expressions",
+                        "link" : "https://www.youtube.com/watch?v=W6NZfCO5SIk&pp=ygUVZmlyc3QgamF2YXNjcmlwdCBjb2Rl "
+                    },
+                    {
+                        "id": "1-6",
+                        "title": "Conditional Statements",
+                        "link" : "https://www.youtube.com/watch?v=W6NZfCO5SIk&pp=ygUVZmlyc3QgamF2YXNjcmlwdCBjb2Rl "
+                    },
+                    {
+                        "id": "1-7",
+                        "title": "Loops",
+                        "link" : "https://www.youtube.com/watch?v=W6NZfCO5SIk&pp=ygUVZmlyc3QgamF2YXNjcmlwdCBjb2Rl "
+                    }
+                ]
+            },
+            {
+                "title": "Functions and Objects",
+                "lessons": [
+                    {
+                        "id": "1-8",
+                        "title": "Creating Functions",
+                        "link" : " https://www.youtube.com/watch?v=W6NZfCO5SIk&pp=ygUVZmlyc3QgamF2YXNjcmlwdCBjb2Rl"
+                    },
+                    {
+                        "id": "1-9",
+                        "title": "Function Parameters and Returns",
+                        "link" : "https://www.youtube.com/watch?v=W6NZfCO5SIk&pp=ygUVZmlyc3QgamF2YXNjcmlwdCBjb2Rl "
+                    },
+                    {
+                        "id": "1-10",
+                        "title": "Objects and Properties",
+                        "link" : " https://www.youtube.com/watch?v=W6NZfCO5SIk&pp=ygUVZmlyc3QgamF2YXNjcmlwdCBjb2Rl"
+                    },
+                    {
+                        "id": "1-11",
+                        "title": "Arrays",
+                        "link" : "https://www.youtube.com/watch?v=W6NZfCO5SIk&pp=ygUVZmlyc3QgamF2YXNjcmlwdCBjb2Rl "
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "title": "Advanced CSS and Sass",
+        "shortDescription": "Take your CSS skills to the next level with advanced techniques",
+        "description": "This course dives deep into modern CSS features including Flexbox, Grid, animations, and transitions. You'll also learn how to use Sass to write more maintainable and powerful CSS code.",
+        "category": "design",
+        "level": "intermediate",
+        "instructor": "Michael Chen",
+        "duration": "8 weeks",
+        "price": 59.99,
+        "rating": 4.8,
+        "image": "https://cdn.mos.cms.futurecdn.net/Vp9WvV7YKdH4k8sKRePcE8.jpg",
+        "learningPoints": [
+            "Master CSS Grid and Flexbox",
+            "Create complex layouts",
+            "Implement animations and transitions",
+            "Write efficient Sass code",
+            "Build responsive designs",
+            "Optimize CSS performance"
+        ],
+        "modules": [
+            {
+                "title": "CSS Layout Techniques",
+                "lessons": [
+                    {
+                        "id": "2-1",
+                        "title": "Flexbox Fundamentals",
+                        "link" : "https://www.youtube.com/watch?v=phWxA89Dy94&pp=ygUURmxleGJveCBGdW5kYW1lbnRhbHM%3D "
+                    },
+                    {
+                        "id": "2-2",
+                        "title": "Advanced Flexbox Patterns",
+                        "link" : " https://www.youtube.com/watch?v=phWxA89Dy94&pp=ygUURmxleGJveCBGdW5kYW1lbnRhbHM%3D"
+                    },
+                    {
+                        "id": "2-3",
+                        "title": "CSS Grid Basics",
+                        "link" : "https://www.youtube.com/watch?v=rg7Fvvl3taU&pp=ygUPQ1NTIEdyaWQgQmFzaWNz "
+                    },
+                    {
+                        "id": "2-4",
+                        "title": "Complex Grid Layouts",
+                        "link" : "https://www.youtube.com/watch?v=rg7Fvvl3taU&pp=ygUPQ1NTIEdyaWQgQmFzaWNz "
+                    }
+                ]
+            },
+            {
+                "title": "Sass Essentials",
+                "lessons": [
+                    {
+                        "id": "2-5",
+                        "title": "Introduction to Sass",
+                        "link" : "https://www.youtube.com/watch?v=akDIJa0AP5c&t=14s&pp=ygUUSW50cm9kdWN0aW9uIHRvIFNhc3M%3D "
+                    },
+                    {
+                        "id": "2-6",
+                        "title": "Variables and Nesting",
+                        "link" : "https://www.youtube.com/watch?v=akDIJa0AP5c&t=14s&pp=ygUUSW50cm9kdWN0aW9uIHRvIFNhc3M%3D "
+                    },
+                    {
+                        "id": "2-7",
+                        "title": "Mixins and Functions",
+                        "link" : "https://www.youtube.com/watch?v=akDIJa0AP5c&t=14s&pp=ygUUSW50cm9kdWN0aW9uIHRvIFNhc3M%3D "
+                    },
+                    {
+                        "id": "2-8",
+                        "title": "Sass Best Practices",
+                        "link" : " https://www.youtube.com/watch?v=akDIJa0AP5c&t=14s&pp=ygUUSW50cm9kdWN0aW9uIHRvIFNhc3M%3D"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Python for Data Science",
+        "shortDescription": "Learn Python programming for data analysis and visualization",
+        "description": "This comprehensive course teaches you how to use Python for data science. You'll learn to work with NumPy, Pandas, Matplotlib, and other essential libraries for data analysis and visualization.",
+        "category": "programming",
+        "level": "intermediate",
+        "instructor": "David Wilson",
+        "duration": "10 weeks",
+        "price": 79.99,
+        "rating": 4.9,
+        "image": "https://www.h2kinfosys.com/blog/wp-content/uploads/2024/10/Python-01_2_1.png",
+        "learningPoints": [
+            "Python programming fundamentals",
+            "Data manipulation with Pandas",
+            "Numerical computing with NumPy",
+            "Data visualization with Matplotlib",
+            "Basic statistical analysis",
+            "Working with real-world datasets"
+        ],
+        "modules": [
+            {
+                "title": "Python Basics",
+                "lessons": [
+                    {
+                        "id": "3-1",
+                        "title": "Python Syntax Review",
+                        "link" : "https://www.youtube.com/watch?v=fWjsdhR3z3c&pp=ygUNUHl0aG9uIEJhc2ljc9IHCQnHCQGHKiGM7w%3D%3D "
+                    },
+                    {
+                        "id": "3-2",
+                        "title": "Working with Data Structures",
+                        "link" : " https://www.youtube.com/watch?v=fWjsdhR3z3c&pp=ygUNUHl0aG9uIEJhc2ljc9IHCQnHCQGHKiGM7w%3D%3D "
+                    },
+                    {
+                        "id": "3-3",
+                        "title": "Functions and Modules",
+                        "link" : "https://www.youtube.com/watch?v=fWjsdhR3z3c&pp=ygUNUHl0aG9uIEJhc2ljc9IHCQnHCQGHKiGM7w%3D%3D "
+                    }
+                ]
+            },
+            {
+                "title": "Data Analysis",
+                "lessons": [
+                    {
+                        "id": "3-4",
+                        "title": "Introduction to NumPy",
+                        "link" : "https://www.youtube.com/watch?v=EsDFiZPljYo&list=PLWKjhJtqVAblvI1i46ScbKV2jH1gdL7VQ&ab_channel=freeCodeCamp.org "
+                    },
+                    {
+                        "id": "3-5",
+                        "title": "Pandas DataFrames",
+                        "link" : "https://www.youtube.com/watch?v=EsDFiZPljYo&list=PLWKjhJtqVAblvI1i46ScbKV2jH1gdL7VQ&ab_channel=freeCodeCamp.org "
+                    },
+                    {
+                        "id": "3-6",
+                        "title": "Data Cleaning Techniques",
+                        "link" : "https://www.youtube.com/watch?v=EsDFiZPljYo&list=PLWKjhJtqVAblvI1i46ScbKV2jH1gdL7VQ&ab_channel=freeCodeCamp.org "
+                    },
+                    {
+                        "id": "3-7",
+                        "title": "Data Aggregation",
+                        "link" : "https://www.youtube.com/watch?v=EsDFiZPljYo&list=PLWKjhJtqVAblvI1i46ScbKV2jH1gdL7VQ&ab_channel=freeCodeCamp.org "
+                    }
+                ]
+            },
+            {
+                "title": "Data Visualization",
+                "lessons": [
+                    {
+                        "id": "3-8",
+                        "title": "Matplotlib Basics",
+                        "link" : "https://www.youtube.com/watch?v=EsDFiZPljYo&list=PLWKjhJtqVAblvI1i46ScbKV2jH1gdL7VQ&ab_channel=freeCodeCamp.org "
+                    },
+                    {
+                        "id": "3-9",
+                        "title": "Creating Effective Visualizations",
+                        "link" : "https://www.youtube.com/watch?v=EsDFiZPljYo&list=PLWKjhJtqVAblvI1i46ScbKV2jH1gdL7VQ&ab_channel=freeCodeCamp.org "
+                    },
+                    {
+                        "id": "3-10",
+                        "title": "Customizing Plots",
+                        "link" : "https://www.youtube.com/watch?v=EsDFiZPljYo&list=PLWKjhJtqVAblvI1i46ScbKV2jH1gdL7VQ&ab_channel=freeCodeCamp.org "
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "title": "Digital Marketing Fundamentals",
+        "shortDescription": "Learn the core concepts of digital marketing",
+        "description": "This course covers all aspects of digital marketing including SEO, social media marketing, email marketing, content marketing, and paid advertising. You'll learn strategies to grow businesses online.",
+        "category": "business",
+        "level": "beginner",
+        "instructor": "Emily Rodriguez",
+        "duration": "5 weeks",
+        "price": 39.99,
+        "rating": 4.5,
+        "image": "https://www.monash.edu/__data/assets/image/0006/3997950/illustration-digital-marketing.jpg",
+        "learningPoints": [
+            "Understand digital marketing channels",
+            "Develop SEO strategies",
+            "Create social media campaigns",
+            "Write effective marketing emails",
+            "Analyze marketing performance",
+            "Develop a digital marketing plan"
+        ],
+        "modules": [
+            {
+                "title": "Digital Marketing Overview",
+                "lessons": [
+                    {
+                        "id": "4-1",
+                        "title": "Introduction to Digital Marketing",
+                        "link" : "https://www.youtube.com/watch?v=aC-DwwgqG6A&pp=ygUhSW50cm9kdWN0aW9uIHRvIERpZ2l0YWwgTWFya2V0aW5n "
+                    },
+                    {
+                        "id": "4-2",
+                        "title": "The Digital Marketing Funnel",
+                        "link" : "https://www.youtube.com/watch?v=aC-DwwgqG6A&pp=ygUhSW50cm9kdWN0aW9uIHRvIERpZ2l0YWwgTWFya2V0aW5n "
+                    }
+                ]
+            },
+            {
+                "title": "Content Marketing",
+                "lessons": [
+                    {
+                        "id": "4-3",
+                        "title": "Creating Valuable Content",
+                        "link" : "https://www.youtube.com/watch?v=aC-DwwgqG6A&pp=ygUhSW50cm9kdWN0aW9uIHRvIERpZ2l0YWwgTWFya2V0aW5n "
+                    },
+                    {
+                        "id": "4-4",
+                        "title": "Content Distribution Strategies",
+                        "link" : " https://www.youtube.com/watch?v=aC-DwwgqG6A&pp=ygUhSW50cm9kdWN0aW9uIHRvIERpZ2l0YWwgTWFya2V0aW5n"
+                    }
+                ]
+            },
+            {
+                "title": "Social Media Marketing",
+                "lessons": [
+                    {
+                        "id": "4-5",
+                        "title": "Platform Overview",
+                        "link" : " https://www.youtube.com/watch?v=aC-DwwgqG6A&pp=ygUhSW50cm9kdWN0aW9uIHRvIERpZ2l0YWwgTWFya2V0aW5n"
+                    },
+                    {
+                        "id": "4-6",
+                        "title": "Creating Engaging Posts",
+                        "link" : " https://www.youtube.com/watch?v=aC-DwwgqG6A&pp=ygUhSW50cm9kdWN0aW9uIHRvIERpZ2l0YWwgTWFya2V0aW5n"
+                    },
+                    {
+                        "id": "4-7",
+                        "title": "Social Media Advertising",
+                        "link" : "https://www.youtube.com/watch?v=aC-DwwgqG6A&pp=ygUhSW50cm9kdWN0aW9uIHRvIERpZ2l0YWwgTWFya2V0aW5n "
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "title": "Machine Learning Basics",
+        "shortDescription": "Introduction to machine learning concepts and algorithms",
+        "description": "This course provides a gentle introduction to machine learning. You'll learn about different types of machine learning, common algorithms, and how to implement them using Python and scikit-learn.",
+        "category": "science",
+        "level": "advanced",
+        "instructor": "Dr. Robert Kim",
+        "duration": "12 weeks",
+        "price": 99.99,
+        "rating": 4.8,
+        "image": "https://media.licdn.com/dms/image/v2/C4E12AQFgF8Qwpczuvw/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1606124021682?e=2147483647&v=beta&t=U2bRNiHpP6T72jYpI3QhbtAHhWsL5hVEaivbEkrCBZg",
+        "learningPoints": [
+            "Understand machine learning concepts",
+            "Work with supervised and unsupervised learning",
+            "Implement regression and classification",
+            "Evaluate model performance",
+            "Use scikit-learn library",
+            "Apply ML to real-world problems"
+        ],
+        "modules": [
+            {
+                "title": "Introduction to ML",
+                "lessons": [
+                    {
+                        "id": "5-1",
+                        "title": "What is Machine Learning?",
+                        "link" : "https://www.youtube.com/watch?v=ukzFI9rgwfU&pp=ygUSSW50cm9kdWN0aW9uIHRvIE1M "
+                    },
+                    {
+                        "id": "5-2",
+                        "title": "Types of Machine Learning",
+                        "link" : "https://www.youtube.com/watch?v=ukzFI9rgwfU&pp=ygUSSW50cm9kdWN0aW9uIHRvIE1M "
+                    },
+                    {
+                        "id": "5-3",
+                        "title": "Setting Up Your Environment",
+                        "link" : "https://www.youtube.com/watch?v=ukzFI9rgwfU&pp=ygUSSW50cm9kdWN0aW9uIHRvIE1M "
+                    }
+                ]
+            },
+            {
+                "title": "Supervised Learning",
+                "lessons": [
+                    {
+                        "id": "5-4",
+                        "title": "Linear Regression",
+                        "link" : "https://www.youtube.com/watch?v=1FZ0A1QCMWc&pp=ygUTU3VwZXJ2aXNlZCBMZWFybmluZw%3D%3D "
+                    },
+                    {
+                        "id": "5-5",
+                        "title": "Logistic Regression",
+                        "link" : "https://www.youtube.com/watch?v=1FZ0A1QCMWc&pp=ygUTU3VwZXJ2aXNlZCBMZWFybmluZw%3D%3D "
+                    },
+                    {
+                        "id": "5-6",
+                        "title": "Decision Trees",
+                        "link" : "https://www.youtube.com/watch?v=1FZ0A1QCMWc&pp=ygUTU3VwZXJ2aXNlZCBMZWFybmluZw%3D%3D "
+                    },
+                    {
+                        "id": "5-7",
+                        "title": "Model Evaluation",
+                        "link" : "https://www.youtube.com/watch?v=1FZ0A1QCMWc&pp=ygUTU3VwZXJ2aXNlZCBMZWFybmluZw%3D%3D "
+                    }
+                ]
+            },
+            {
+                "title": "Unsupervised Learning",
+                "lessons": [
+                    {
+                        "id": "5-8",
+                        "title": "Clustering Algorithms",
+                        "link" : "https://www.youtube.com/watch?v=W01tIRP_Rqs&pp=ygUVVW5zdXBlcnZpc2VkIExlYXJuaW5n "
+                    },
+                    {
+                        "id": "5-9",
+                        "title": "Dimensionality Reduction",
+                        "link" : "https://www.youtube.com/watch?v=W01tIRP_Rqs&pp=ygUVVW5zdXBlcnZpc2VkIExlYXJuaW5n "
+                    }
+                ]
+            }
+        ]
+    },{
+        "id": 3,
+        "title": "Artificial Intelegence",
+        "shortDescription": "Learn Python programming for data analysis and visualization",
+        "description": "This comprehensive course teaches you how to use Python for data science. You'll learn to work with NumPy, Pandas, Matplotlib, and other essential libraries for data analysis and visualization.",
+        "category": "programming",
+        "level": "advanced",
+        "instructor": "David Wilson",
+        "duration": "10 weeks",
+        "price": 79.99,
+        "rating": 4.9,
+        "image": "https://assets.aboutamazon.com/dims4/default/ed553e7/2147483647/strip/false/crop/4108x2304+0+0/resize/1486x833!/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2F36%2F59%2Feba4adcc4f88a972b5639ed1dde0%2Fadobestock-712831308.jpeg",
+        "learningPoints": [
+            "Python programming fundamentals",
+            "Data manipulation with Pandas",
+            "Numerical computing with NumPy",
+            "Data visualization with Matplotlib",
+            "Basic statistical analysis",
+            "Working with real-world datasets"
+        ],
+        "modules": [
+            {
+                "title": "Python Basics",
+                "lessons": [
+                    {
+                        "id": "6-1",
+                        "title": "Python Syntax Review",
+                        "link" : "https://www.youtube.com/watch?v=fWjsdhR3z3c&pp=ygUNUHl0aG9uIEJhc2ljc9IHCQnHCQGHKiGM7w%3D%3D "
+                    },
+                    {
+                        "id": "6-2",
+                        "title": "Working with Data Structures",
+                        "link" : " https://www.youtube.com/watch?v=fWjsdhR3z3c&pp=ygUNUHl0aG9uIEJhc2ljc9IHCQnHCQGHKiGM7w%3D%3D "
+                    },
+                    {
+                        "id": "6-3",
+                        "title": "Functions and Modules",
+                        "link" : "https://www.youtube.com/watch?v=fWjsdhR3z3c&pp=ygUNUHl0aG9uIEJhc2ljc9IHCQnHCQGHKiGM7w%3D%3D "
+                    }
+                ]
+            },
+            {
+                "title": "Data Analysis",
+                "lessons": [
+                    {
+                        "id": "6-4",
+                        "title": "Introduction to NumPy",
+                        "link" : "https://www.youtube.com/watch?v=EsDFiZPljYo&list=PLWKjhJtqVAblvI1i46ScbKV2jH1gdL7VQ&ab_channel=freeCodeCamp.org "
+                    },
+                    {
+                        "id": "6-5",
+                        "title": "Pandas DataFrames",
+                        "link" : "https://www.youtube.com/watch?v=EsDFiZPljYo&list=PLWKjhJtqVAblvI1i46ScbKV2jH1gdL7VQ&ab_channel=freeCodeCamp.org "
+                    },
+                    {
+                        "id": "6-6",
+                        "title": "Data Cleaning Techniques",
+                        "link" : "https://www.youtube.com/watch?v=EsDFiZPljYo&list=PLWKjhJtqVAblvI1i46ScbKV2jH1gdL7VQ&ab_channel=freeCodeCamp.org "
+                    },
+                    {
+                        "id": "6-7",
+                        "title": "Data Aggregation",
+                        "link" : "https://www.youtube.com/watch?v=EsDFiZPljYo&list=PLWKjhJtqVAblvI1i46ScbKV2jH1gdL7VQ&ab_channel=freeCodeCamp.org "
+                    }
+                ]
+            },
+            {
+                "title": "Data Visualization",
+                "lessons": [
+                    {
+                        "id": "6-8",
+                        "title": "Matplotlib Basics",
+                        "link" : "https://www.youtube.com/watch?v=EsDFiZPljYo&list=PLWKjhJtqVAblvI1i46ScbKV2jH1gdL7VQ&ab_channel=freeCodeCamp.org "
+                    },
+                    {
+                        "id": "6-9",
+                        "title": "Creating Effective Visualizations",
+                        "link" : "https://www.youtube.com/watch?v=EsDFiZPljYo&list=PLWKjhJtqVAblvI1i46ScbKV2jH1gdL7VQ&ab_channel=freeCodeCamp.org "
+                    },
+                    {
+                        "id": "6-10",
+                        "title": "Customizing Plots",
+                        "link" : "https://www.youtube.com/watch?v=EsDFiZPljYo&list=PLWKjhJtqVAblvI1i46ScbKV2jH1gdL7VQ&ab_channel=freeCodeCamp.org "
+                    }
+                ]
+            }
+        ]
+    }
+]
